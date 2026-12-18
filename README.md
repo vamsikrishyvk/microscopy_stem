@@ -1,0 +1,1 @@
+python run_vlm.py --model_name "unsloth/Qwen2-VL-7B-Instruct-bnb-4bit"  --lora_r 32 --lora_alpha 64 --lora_dropout 0.05 --use_rslora --learning_rate 5e-5 --max_steps 45 --warmup_ratio 0.05 --max_grad_norm 1.0 --batch_size 1 --gradient_accumulation_steps 8 --output_dir outputs/experiment_03 
